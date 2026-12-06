@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 01/12/2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -39,14 +39,21 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
-## Output:
+<img width="1112" height="748" alt="WhatsApp Image 2026-12-03 at 14 22 26 (5)" src="https://github.com/user-attachments/assets/a3afc5e2-01a0-4b09-be72-13cd8f639429" />
 
-### Name:
-### Register Number:
+<img width="1096" height="591" alt="WhatsApp Image 2026-12-03 at 14 22 26 (6)" src="https://github.com/user-attachments/assets/cf15d4f6-0478-4f42-b819-7c990667a8dc" />
+
+<img width="1105" height="620" alt="WhatsApp Image 2026-12-03 at 14 22 26 (7)" src="https://github.com/user-attachments/assets/f7fea3c2-6b04-4ff3-b8cc-0bc13f963526" />
+
+<img width="1047" height="632" alt="WhatsApp Image 2026-12-03 at 14 22 26 (8)" src="https://github.com/user-attachments/assets/368deb61-5df0-4b19-a690-2eee41bd8cac" />
+
+<img width="1081" height="618" alt="WhatsApp Image 2026-12-03 at 14 22 26 (9)" src="https://github.com/user-attachments/assets/213f4c24-5768-43ee-b8c2-eb4061fb7cd6" />
+
+<img width="1076" height="622" alt="WhatsApp Image 2026-12-03 at 14 22 31" src="https://github.com/user-attachments/assets/b84cd9fb-8450-4d33-896f-1b81b9aa3a92" />
+
+### Name: MITHESH K
+### Register Number: 26011015
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
